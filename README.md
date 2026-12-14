@@ -76,6 +76,7 @@ I believe in continuous learning, writing better code, and building projects tha
 
 - Persian — Native
 - German — B1 (Currently improving towards B2)
+- English — B1 (Currently improving towards B2)
 
 ---
 
